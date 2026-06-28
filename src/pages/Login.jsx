@@ -40,7 +40,7 @@ export default function Login() {
 
     setLoading(true)
     try {
-      const response = await fetch('http://localhost:8081/auth/login', {
+      const response = await fetch('http://localhost:8085/auth/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData)
@@ -72,7 +72,7 @@ export default function Login() {
         <p>Ingresa tus credenciales para acceder al panel</p>
 
         {error && (
-          <div className="sl-alert sl-alert-error">⚠️ {error}</div>
+          <div className="sl-alert sl-alert-error"> {error}</div>
         )}
 
         <form onSubmit={handleLogin} noValidate>

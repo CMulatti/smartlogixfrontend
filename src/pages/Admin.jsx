@@ -19,7 +19,7 @@ export default function Admin() {
   const fetchProducts = useCallback(async () => {
     try {
       setLoadingProducts(true)
-      const data = await get('http://localhost:8082/products')
+      const data = await get('http://localhost:8085/products')
       setProducts(data)
     } catch (err) {
       console.error('Error fetching products:', err)
@@ -31,7 +31,7 @@ export default function Admin() {
   const fetchOrders = useCallback(async () => {
     try {
       setLoadingOrders(true)
-      const data = await get('http://localhost:8083/orders')
+      const data = await get('http://localhost:8085/orders')
       setOrders(data)
     } catch (err) {
       console.error('Error fetching orders:', err)
@@ -43,7 +43,7 @@ export default function Admin() {
   const fetchShipments = useCallback(async () => {
     try {
       setLoadingShipments(true)
-      const data = await get('http://localhost:8084/shipments')
+      const data = await get('http://localhost:8085/shipments')
       setShipments(data)
     } catch (err) {
       console.error('Error fetching shipments:', err)

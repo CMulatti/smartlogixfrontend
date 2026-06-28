@@ -10,7 +10,7 @@ export function useApi() {
   }
  
   const get = async (url) => {
-    const res = await fetch(url, { headers })
+    const res = await fetch(url, { headers }) 
     if (!res.ok) throw new Error(`GET ${url} failed: ${res.status}`)
     return res.json()
   }
